@@ -92,7 +92,6 @@ Always curious. Always experimenting. Always building.
 
 🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sarra-ai24/)
 
-📩 **Email:** sarraaissiou24@gmail.com
 💻 **GitHub:** You're already here. Explore my repositories and let's build something interesting!
 
 ---
